@@ -10,7 +10,6 @@ release/
 *.local
 
 # IDE
-.vscode/*
 !.vscode/extensions.json
 .idea/
 *.suo
@@ -20,8 +19,6 @@ release/
 *.sw?
 
 # Environment
-.env
-.env.local
 .env.*.local
 
 # Logs
